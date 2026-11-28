@@ -1,116 +1,87 @@
+
 <div align="center">
 
-<h1>
-  Hi there! 
-  <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="35px">
-  I'm <span style="color:#2196F3;">Harshal Gondaliya</span>
-</h1>
+# Hi, I'm Harshal Gondaliya 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=2196F3&center=true&vCenter=true&width=650&lines=Software+Engineer;AI+%2F+ML+Specialist;Python+%26+DSA+Enthusiast;Building+Scalable+%26+Intelligent+Systems;Open+Source+Contributor" />
+**Software Engineering · Artificial Intelligence · System Design**
 
-<p align="center">
-  <a href="https://linkedin.com/in/harshalgondaliya">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://www.leetcode.com/harshalgondaliya">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-  </a>
-  <a href="mailto:harshalgondaliya07@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://harshalgondaliya.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-2196F3?style=for-the-badge&logo=vercel&logoColor=white"/>
-  </a>
-</p>
+I enjoy solving complex problems and building simple, intelligent, and scalable solutions.
 
-<img src="https://komarev.com/ghpvc/?username=harshalgondaliya&style=flat-square&color=2196F3" />
+<a href="https://linkedin.com/in/harshalgondaliya">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://www.leetcode.com/harshalgondaliya">
+  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black"/>
+</a>
+<a href="https://harshalgondaliya.vercel.app">
+  <img src="https://img.shields.io/badge/Portfolio-181717?style=flat-square&logo=vercel&logoColor=white"/>
+</a>
+<a href="mailto:harshalgondaliya07@gmail.com">
+  <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white"/>
+</a>
 
 </div>
 
 ---
 
-## 🚀 About Me
+### About Me
 
-- 👨‍💻 **Software Engineer** with strong AI/ML foundation  
-- 🧠 Passionate about **problem solving, system design & scalability**
-- 🐍 Python-first developer with **strong DSA skills**
-- 🤖 Experience in **Machine Learning, Computer Vision & Data Pipelines**
-- ⚡ Fun Fact: I enjoy breaking complex problems into elegant solutions 😄
+I'm a developer interested in the intersection of software engineering, 
+artificial intelligence, and scalable systems.
 
----
+- Building intelligent applications with AI and Machine Learning.
+- Exploring distributed systems, cloud architecture, and backend engineering.
+- Strengthening problem-solving skills through data structures and algorithms.
+- Always learning, experimenting, and improving.
 
-## 🛠️ Tech Stack
+### Technologies I Work With
 
-<table>
-<tr>
-<td width="50%" valign="top">
+**Programming Languages**
 
-### 💻 Languages
 <img src="https://skillicons.dev/icons?i=python,cpp,java,js,html,css" />
 
-### 🌐 Frameworks & Web
-<img src="https://skillicons.dev/icons?i=django,flask,nodejs,bootstrap,selenium" />
+**Backend & Development**
 
-</td>
-<td width="50%" valign="top">
+<img src="https://skillicons.dev/icons?i=django,flask,fastapi,nodejs,react" />
 
-### 🤖 AI / ML / Data
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,opencv,mongodb,mysql" />
+**Artificial Intelligence & Machine Learning**
 
-### ☁️ Cloud & DevOps
-<img src="https://skillicons.dev/icons?i=aws,gcp,git,linux,docker" />
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,opencv" />
 
-</td>
-</tr>
-</table>
+**Databases & Caching**
 
----
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis" />
 
-## 🚀 Featured Projects
+**Cloud & DevOps**
 
-| Project | Description | Tech |
-|-------|------------|------|
-| **AI Resume Analyzer** | ML-based resume screening & scoring | Python, NLP, ML |
-| **Smart Attendance System** | Face recognition based attendance | OpenCV, Python |
-| **Scalable REST API** | High-performance backend service | Django, PostgreSQL |
-| **Portfolio Website** | Personal brand & projects showcase | Next.js, Tailwind |
-
-➡️ *More projects available on my repositories*
+<img src="https://skillicons.dev/icons?i=aws,gcp,docker,terraform,git,githubactions,linux" />
 
 ---
 
-## 🧠 DSA & Problem Solving
+### Selected Projects
 
-- 🟧 **LeetCode:** Active problem solver
-- 🔹 Topics: Arrays, Trees, Graphs, DP, Greedy, Recursion
-- 🐍 Clean & optimized Python solutions
-- 📈 Focus on **time & space complexity**
+| Project | Overview |
+| :--- | :--- |
+| **AURA** | Intelligent fashion recommendation platform combining machine learning and microservices. |
+| **BorrowBuy** | Equipment rental and management platform with scalable AWS cloud architecture. |
+| **AI Resume Analyzer** | Intelligent resume analysis using NLP and machine learning. |
+| **Smart Attendance System** | Computer vision-based facial recognition and attendance system. |
+| **Personal Portfolio** | A collection of my projects, skills, and technical journey. |
 
----
+### Currently Exploring
 
-
-
-
-## 📜 Certifications (Optional Section)
-
-- 🏅 Machine Learning Specialization
-- 🏅 Python for Data Structures
-- 🏅 Cloud Fundamentals (AWS/GCP)
-
----
-
-## 🤝 Let’s Connect
-
-💡 Open to:
-- Software Engineering Roles
-- AI / ML Opportunities
-- Backend & System Design Work
-- Open Source Collaboration
-
-📫 **Email:** `harshalgondaliya07@gmail.com`
+- Advanced Data Structures & Algorithms
+- Distributed Systems & Microservices
+- Applied Machine Learning
+- Cloud Architecture & DevOps
+- Scalable Backend Engineering
 
 ---
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=2196F3&height=120&section=footer"/>
+
+*Stay curious. Keep learning. Build meaningful things.*
+
+<img src="https://komarev.com/ghpvc/?username=harshalgondaliya&style=flat-square&color=grey&label=Profile+Views" />
+
 </div>
